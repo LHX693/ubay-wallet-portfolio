@@ -1,0 +1,202 @@
+/*
+ * @ubay/brand — design tokens (Ubay Wallet, testnet prototype)
+ * Names are a stable contract. Add new tokens; do not rename existing ones.
+ * Contrast results for every text/background pair: docs/design/PRODUCT_DESIGN.md §9
+ * (regenerate with `node packages/brand/scripts/contrast.mjs`).
+ */
+:root {
+  color-scheme: light dark;
+
+  /* ---------- Color: light (default) ---------- */
+  --ubay-color-primary: #2f5bea;          /* brand blue; 5.3:1 on white */
+  --ubay-color-primary-hover: #2449c4;
+  --ubay-color-primary-active: #1d3ba0;
+  --ubay-color-on-primary: #ffffff;       /* text on primary fills */
+  --ubay-color-primary-subtle: #eaf0ff;   /* tinted backgrounds, selected rows */
+
+  --ubay-color-bg: #f6f7f9;               /* page background */
+  --ubay-color-surface: #ffffff;          /* cards, panels, inputs */
+  --ubay-color-surface-raised: #ffffff;   /* dialogs, popovers */
+  --ubay-color-surface-sunken: #eef0f3;   /* code blocks, read-only fields */
+  --ubay-color-text: #14161a;             /* body + headings */
+  --ubay-color-text-muted: #5b6270;       /* secondary text; AA on bg and surface */
+  --ubay-color-text-subtle: #6b7280;      /* placeholder/meta; AA on surface only */
+  --ubay-color-border: #d5d9e0;           /* dividers, card outlines (decorative) */
+  --ubay-color-border-strong: #8a919e;    /* input borders; 3:1 non-text contrast */
+
+  /* Status: base = text/icon color on surface; -bg = badge/alert fill; -border = outline */
+  --ubay-color-success: #17733f;
+  --ubay-color-success-bg: #e6f4ec;
+  --ubay-color-success-border: #9fd3b4;
+  --ubay-color-warning: #8a5a00;
+  --ubay-color-warning-bg: #fdf3dc;
+  --ubay-color-warning-border: #e9c97a;
+  --ubay-color-danger: #b42323;
+  --ubay-color-danger-bg: #fdeaea;
+  --ubay-color-danger-border: #f0a8a8;
+  --ubay-color-info: #2f5bea;
+  --ubay-color-info-bg: #eaf0ff;
+  --ubay-color-info-border: #aebff5;
+  --ubay-color-neutral: #4a5160;          /* "expired"/inactive states */
+  --ubay-color-neutral-bg: #eef0f3;
+  --ubay-color-neutral-border: #c9ced6;
+
+  /* Testnet banner — always visible, never dismissible */
+  --ubay-color-testnet-bg: #fde68a;
+  --ubay-color-testnet-text: #3d2c00;
+  --ubay-color-testnet-border: #e0b83a;
+
+  /* ---------- Typography ---------- */
+  --ubay-font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --ubay-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --ubay-font-size-xs: 0.75rem;    /* 12px — meta, badge */
+  --ubay-font-size-sm: 0.875rem;   /* 14px — secondary, table */
+  --ubay-font-size-md: 1rem;       /* 16px — body, inputs (prevents iOS zoom) */
+  --ubay-font-size-lg: 1.25rem;    /* 20px — card titles */
+  --ubay-font-size-xl: 1.75rem;    /* 28px — page titles */
+  --ubay-font-size-2xl: 2.5rem;    /* 40px — payment amount hero */
+  --ubay-font-weight-regular: 400;
+  --ubay-font-weight-medium: 500;
+  --ubay-font-weight-semibold: 600;
+  --ubay-font-weight-bold: 700;
+  --ubay-line-height-tight: 1.2;
+  --ubay-line-height-normal: 1.5;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --ubay-space-1: 0.25rem;  /* 4  */
+  --ubay-space-2: 0.5rem;   /* 8  */
+  --ubay-space-3: 0.75rem;  /* 12 */
+  --ubay-space-4: 1rem;     /* 16 */
+  --ubay-space-5: 1.5rem;   /* 24 */
+  --ubay-space-6: 2rem;     /* 32 */
+  --ubay-space-7: 3rem;     /* 48 */
+  --ubay-space-8: 4rem;     /* 64 */
+
+  /* ---------- Radii ---------- */
+  --ubay-radius-sm: 6px;
+  --ubay-radius-md: 10px;
+  --ubay-radius-lg: 16px;
+  --ubay-radius-pill: 999px;
+
+  /* ---------- Elevation ---------- */
+  --ubay-shadow-sm: 0 1px 2px rgba(20, 22, 26, 0.06), 0 1px 3px rgba(20, 22, 26, 0.08);
+  --ubay-shadow-md: 0 4px 12px rgba(20, 22, 26, 0.08), 0 2px 4px rgba(20, 22, 26, 0.06);
+
+  /* ---------- Focus ---------- */
+  --ubay-focus-ring-color: #2f5bea;
+  --ubay-focus-ring: 0 0 0 2px var(--ubay-color-surface), 0 0 0 4px var(--ubay-focus-ring-color);
+
+  /* ---------- Motion ---------- */
+  --ubay-duration-fast: 120ms;
+  --ubay-duration-normal: 200ms;
+  --ubay-duration-slow: 320ms;
+  --ubay-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* ---------- Layout ---------- */
+  --ubay-content-max: 30rem;        /* wallet column (480px) */
+  --ubay-content-max-wide: 72rem;   /* merchant dashboard */
+  --ubay-control-height: 2.75rem;   /* 44px touch target */
+
+  /* ---------- Legacy aliases (docs/sections/03-frontend.md names) ---------- */
+  --ubay-primary: var(--ubay-color-primary);
+  --ubay-ink: var(--ubay-color-text);
+  --ubay-surface: var(--ubay-color-surface);
+  --ubay-muted: var(--ubay-color-text-muted);
+  --ubay-success: var(--ubay-color-success);
+  --ubay-warning: var(--ubay-color-warning);
+  --ubay-danger: var(--ubay-color-danger);
+  --ubay-testnet: var(--ubay-color-testnet-bg);
+}
+
+/* ---------- Color: dark ---------- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ubay-color-primary: #7d9bff;
+    --ubay-color-primary-hover: #97afff;
+    --ubay-color-primary-active: #b0c2ff;
+    --ubay-color-on-primary: #0b1020;
+    --ubay-color-primary-subtle: #1b2542;
+
+    --ubay-color-bg: #0f1115;
+    --ubay-color-surface: #181b21;
+    --ubay-color-surface-raised: #20242c;
+    --ubay-color-surface-sunken: #12151a;
+    --ubay-color-text: #eceef2;
+    --ubay-color-text-muted: #a3aab6;
+    --ubay-color-text-subtle: #8f97a4;
+    --ubay-color-border: #2e333d;
+    --ubay-color-border-strong: #6b7382;
+
+    --ubay-color-success: #5fd08f;
+    --ubay-color-success-bg: #12301f;
+    --ubay-color-success-border: #24603d;
+    --ubay-color-warning: #f2c35b;
+    --ubay-color-warning-bg: #33270b;
+    --ubay-color-warning-border: #6b5217;
+    --ubay-color-danger: #ff8a8a;
+    --ubay-color-danger-bg: #3a1717;
+    --ubay-color-danger-border: #7a2c2c;
+    --ubay-color-info: #7d9bff;
+    --ubay-color-info-bg: #1b2542;
+    --ubay-color-info-border: #34478a;
+    --ubay-color-neutral: #b4bac5;
+    --ubay-color-neutral-bg: #242830;
+    --ubay-color-neutral-border: #3c424d;
+
+    --ubay-color-testnet-bg: #4a3a05;
+    --ubay-color-testnet-text: #fde68a;
+    --ubay-color-testnet-border: #7a6110;
+
+    --ubay-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --ubay-shadow-md: 0 4px 14px rgba(0, 0, 0, 0.5);
+    --ubay-focus-ring-color: #97afff;
+  }
+}
+
+/* Explicit opt-in dark theme (same values) for demo toggles: <html data-theme="dark"> */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ubay-color-primary: #7d9bff;
+  --ubay-color-primary-hover: #97afff;
+  --ubay-color-primary-active: #b0c2ff;
+  --ubay-color-on-primary: #0b1020;
+  --ubay-color-primary-subtle: #1b2542;
+  --ubay-color-bg: #0f1115;
+  --ubay-color-surface: #181b21;
+  --ubay-color-surface-raised: #20242c;
+  --ubay-color-surface-sunken: #12151a;
+  --ubay-color-text: #eceef2;
+  --ubay-color-text-muted: #a3aab6;
+  --ubay-color-text-subtle: #8f97a4;
+  --ubay-color-border: #2e333d;
+  --ubay-color-border-strong: #6b7382;
+  --ubay-color-success: #5fd08f;
+  --ubay-color-success-bg: #12301f;
+  --ubay-color-success-border: #24603d;
+  --ubay-color-warning: #f2c35b;
+  --ubay-color-warning-bg: #33270b;
+  --ubay-color-warning-border: #6b5217;
+  --ubay-color-danger: #ff8a8a;
+  --ubay-color-danger-bg: #3a1717;
+  --ubay-color-danger-border: #7a2c2c;
+  --ubay-color-info: #7d9bff;
+  --ubay-color-info-bg: #1b2542;
+  --ubay-color-info-border: #34478a;
+  --ubay-color-neutral: #b4bac5;
+  --ubay-color-neutral-bg: #242830;
+  --ubay-color-neutral-border: #3c424d;
+  --ubay-color-testnet-bg: #4a3a05;
+  --ubay-color-testnet-text: #fde68a;
+  --ubay-color-testnet-border: #7a6110;
+  --ubay-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --ubay-shadow-md: 0 4px 14px rgba(0, 0, 0, 0.5);
+  --ubay-focus-ring-color: #97afff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ubay-duration-fast: 0ms;
+    --ubay-duration-normal: 0ms;
+    --ubay-duration-slow: 0ms;
+  }
+}

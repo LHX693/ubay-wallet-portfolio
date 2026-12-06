@@ -1,0 +1,341 @@
+{
+  "invoice": {
+    "id": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+    "externalRef": "dt-lantern-happy-mxanvqq7",
+    "description": "Dream Town Lantern",
+    "merchant": {
+      "id": "mer_demo",
+      "name": "Demo Shop"
+    },
+    "state": "PAID",
+    "stateVersion": 2,
+    "reviewReason": null,
+    "chainId": 31337,
+    "token": {
+      "address": "0x407e47b20c010e756d363f92db6498341a03c67f",
+      "symbol": "DEMOUSD",
+      "decimals": 6
+    },
+    "amount": "10000000",
+    "buyerAddress": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+    "receivingAddress": "0x764ff861cccba7087b8875f188c5d27b604b8cfc",
+    "createdAt": 1796490201,
+    "expiresAt": 1796491101,
+    "graceSeconds": 120,
+    "serverNow": 1796490201,
+    "attempt": {
+      "id": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "invoiceId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+      "seq": 1,
+      "state": "INCLUDED_SUCCESS",
+      "stateVersion": 5,
+      "sender": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+      "chainId": 31337,
+      "entryPoint": "0x4337084D9E255Ff0702461CF8895CE9E3b5Ff108",
+      "call": {
+        "to": "0x407e47b20c010e756d363f92db6498341a03c67f",
+        "data": "0xa9059cbb000000000000000000000000764ff861cccba7087b8875f188c5d27b604b8cfc0000000000000000000000000000000000000000000000000000000000989680",
+        "value": "0"
+      },
+      "userOpHash": "0x62a4d2757c7c8965f40445d5771522a87dfa2acf7107a7e5bccb9a1bfbca8a8f",
+      "userOp": {
+        "sender": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+        "nonce": "0x0",
+        "callData": "0xb61d27f6000000000000000000000000407e47b20c010e756d363f92db6498341a03c67f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000044a9059cbb000000000000000000000000764ff861cccba7087b8875f188c5d27b604b8cfc000000000000000000000000000000000000000000000000000000000098968000000000000000000000000000000000000000000000000000000000",
+        "callGasLimit": "0x186a0",
+        "verificationGasLimit": "0x186a0",
+        "preVerificationGas": "0xc350",
+        "maxFeePerGas": "0x3b9aca00",
+        "maxPriorityFeePerGas": "0x3b9aca00",
+        "paymaster": "0xef90cc1459bb2e1ef5a4d97e40d01091cbb73c71",
+        "paymasterVerificationGasLimit": "0x186a0",
+        "paymasterPostOpGasLimit": "0x0",
+        "paymasterData": "0x00006b14463100006b1443bbaf1c749db2ea93024dd2dddc729d1590feea77196f3d010522eae90c54241e9bf687474c8099345378d538352d787b9130c87be1d226bc98dfef4bcdf028c06b1b",
+        "signature": "0x1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+      },
+      "opNonce": "0",
+      "validUntil": 1796490801,
+      "sponsorDenyCode": null,
+      "bundleTxHash": "0x6062caa14cf4b5480c67fbff954f38f0ea787b7fd9f3d8bbe0fef64709cb7962",
+      "includedBlockNumber": 2,
+      "confirmations": {
+        "current": 2,
+        "required": 2
+      },
+      "submitError": null,
+      "resolvedAt": 1796490201,
+      "resolutionReason": "CONFIRMED",
+      "createdAt": 1796490201,
+      "updatedAt": 1796490201
+    },
+    "confirmations": {
+      "current": 2,
+      "required": 2
+    },
+    "paidTxHash": "0x6062caa14cf4b5480c67fbff954f38f0ea787b7fd9f3d8bbe0fef64709cb7962",
+    "fulfillment": {
+      "id": 1,
+      "invoiceId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+      "verifiedTransferId": 1,
+      "kind": "DEMO_UNLOCK",
+      "payload": {
+        "unlockCode": "DT-WBWP"
+      },
+      "createdAt": 1796490201
+    }
+  },
+  "summary": {
+    "id": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+    "externalRef": "dt-lantern-happy-mxanvqq7",
+    "description": "Dream Town Lantern",
+    "state": "PAID",
+    "chainId": 31337,
+    "expectedAmount": "10000000",
+    "verifiedAmount": "10000000",
+    "difference": "0",
+    "reviewReason": null,
+    "attempts": 1,
+    "exceptions": [],
+    "explorerUrl": null,
+    "fulfilled": true,
+    "createdAt": 1796490201,
+    "expiresAt": 1796491101
+  },
+  "attempts": [
+    {
+      "id": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "invoiceId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+      "seq": 1,
+      "state": "INCLUDED_SUCCESS",
+      "stateVersion": 5,
+      "sender": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+      "chainId": 31337,
+      "entryPoint": "0x4337084D9E255Ff0702461CF8895CE9E3b5Ff108",
+      "call": {
+        "to": "0x407e47b20c010e756d363f92db6498341a03c67f",
+        "data": "0xa9059cbb000000000000000000000000764ff861cccba7087b8875f188c5d27b604b8cfc0000000000000000000000000000000000000000000000000000000000989680",
+        "value": "0"
+      },
+      "userOpHash": "0x62a4d2757c7c8965f40445d5771522a87dfa2acf7107a7e5bccb9a1bfbca8a8f",
+      "userOp": {
+        "sender": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+        "nonce": "0x0",
+        "callData": "0xb61d27f6000000000000000000000000407e47b20c010e756d363f92db6498341a03c67f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000044a9059cbb000000000000000000000000764ff861cccba7087b8875f188c5d27b604b8cfc000000000000000000000000000000000000000000000000000000000098968000000000000000000000000000000000000000000000000000000000",
+        "callGasLimit": "0x186a0",
+        "verificationGasLimit": "0x186a0",
+        "preVerificationGas": "0xc350",
+        "maxFeePerGas": "0x3b9aca00",
+        "maxPriorityFeePerGas": "0x3b9aca00",
+        "paymaster": "0xef90cc1459bb2e1ef5a4d97e40d01091cbb73c71",
+        "paymasterVerificationGasLimit": "0x186a0",
+        "paymasterPostOpGasLimit": "0x0",
+        "paymasterData": "0x00006b14463100006b1443bbaf1c749db2ea93024dd2dddc729d1590feea77196f3d010522eae90c54241e9bf687474c8099345378d538352d787b9130c87be1d226bc98dfef4bcdf028c06b1b",
+        "signature": "0x1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+      },
+      "opNonce": "0",
+      "validUntil": 1796490801,
+      "sponsorDenyCode": null,
+      "bundleTxHash": "0x6062caa14cf4b5480c67fbff954f38f0ea787b7fd9f3d8bbe0fef64709cb7962",
+      "includedBlockNumber": 2,
+      "confirmations": {
+        "current": 2,
+        "required": 2
+      },
+      "submitError": null,
+      "resolvedAt": 1796490201,
+      "resolutionReason": "CONFIRMED",
+      "createdAt": 1796490201,
+      "updatedAt": 1796490201
+    }
+  ],
+  "transfers": [
+    {
+      "id": 1,
+      "chainId": 31337,
+      "txHash": "0x6062caa14cf4b5480c67fbff954f38f0ea787b7fd9f3d8bbe0fef64709cb7962",
+      "logIndex": 0,
+      "blockNumber": 2,
+      "blockHash": "0x6fe04978aa1821f2d23a01cbb7adbe9b68b7ba5ee63313b72534dae74b0e100e",
+      "blockTimestamp": 1796490201,
+      "tokenAddress": "0x407e47b20c010e756d363f92db6498341a03c67f",
+      "from": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+      "to": "0x764ff861cccba7087b8875f188c5d27b604b8cfc",
+      "amount": "10000000",
+      "userOpHash": "0x62a4d2757c7c8965f40445d5771522a87dfa2acf7107a7e5bccb9a1bfbca8a8f",
+      "attemptId": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "invoiceId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+      "candidateInvoiceId": null,
+      "classification": "EXACT",
+      "source": "ATTEMPT_RECEIPT",
+      "confirmations": 2,
+      "recordedAt": 1796490201,
+      "explorerUrl": null
+    }
+  ],
+  "fulfillment": {
+    "id": 1,
+    "invoiceId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+    "verifiedTransferId": 1,
+    "kind": "DEMO_UNLOCK",
+    "payload": {
+      "unlockCode": "DT-WBWP"
+    },
+    "createdAt": 1796490201
+  },
+  "audit": [
+    {
+      "id": 1,
+      "at": 1796490201,
+      "actor": "merchant:mer_demo",
+      "entityType": "invoice",
+      "entityId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+      "event": "invoice.created",
+      "fromState": null,
+      "toState": "AWAITING_PAYMENT",
+      "correlationId": null,
+      "data": {
+        "amount": "10000000",
+        "scenario": "happy"
+      }
+    },
+    {
+      "id": 2,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "event": "attempt.created",
+      "fromState": null,
+      "toState": "CREATED",
+      "correlationId": null,
+      "data": {
+        "invoiceId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+        "seq": 1
+      }
+    },
+    {
+      "id": 3,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "sponsorship",
+      "entityId": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "event": "sponsorship.approved",
+      "fromState": null,
+      "toState": null,
+      "correlationId": null,
+      "data": {
+        "sponsorshipId": 1,
+        "validUntil": 1796490801
+      }
+    },
+    {
+      "id": 4,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "event": "attempt.transition",
+      "fromState": "CREATED",
+      "toState": "SIGNED",
+      "correlationId": null,
+      "data": {
+        "userOpHash": "0x62a4d2757c7c8965f40445d5771522a87dfa2acf7107a7e5bccb9a1bfbca8a8f"
+      }
+    },
+    {
+      "id": 5,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "event": "attempt.transition",
+      "fromState": "SIGNED",
+      "toState": "SUBMITTED",
+      "correlationId": null,
+      "data": {}
+    },
+    {
+      "id": 6,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "invoice",
+      "entityId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+      "event": "invoice.transition",
+      "fromState": "AWAITING_PAYMENT",
+      "toState": "CONFIRMING",
+      "correlationId": null,
+      "data": {}
+    },
+    {
+      "id": 7,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "event": "attempt.transition",
+      "fromState": "SUBMITTED",
+      "toState": "INCLUDED_SUCCESS",
+      "correlationId": null,
+      "data": {
+        "txHash": "0x6062caa14cf4b5480c67fbff954f38f0ea787b7fd9f3d8bbe0fef64709cb7962",
+        "blockNumber": 2
+      }
+    },
+    {
+      "id": 8,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ217DV4DB8FB1J4TCWAE",
+      "event": "attempt.resolved",
+      "fromState": "INCLUDED_SUCCESS",
+      "toState": "INCLUDED_SUCCESS",
+      "correlationId": null,
+      "data": {
+        "reason": "CONFIRMED"
+      }
+    },
+    {
+      "id": 9,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "transfer",
+      "entityId": "1",
+      "event": "transfer.recorded",
+      "fromState": null,
+      "toState": null,
+      "correlationId": null,
+      "data": {
+        "classification": "EXACT",
+        "amount": "10000000",
+        "invoiceId": "inv_01M93JJ20M46NG9R7FKHZVH47H"
+      }
+    },
+    {
+      "id": 10,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "invoice",
+      "entityId": "inv_01M93JJ20M46NG9R7FKHZVH47H",
+      "event": "invoice.transition",
+      "fromState": "CONFIRMING",
+      "toState": "PAID",
+      "correlationId": null,
+      "data": {}
+    },
+    {
+      "id": 11,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "fulfillment",
+      "entityId": "1",
+      "event": "fulfillment.created",
+      "fromState": null,
+      "toState": null,
+      "correlationId": null,
+      "data": {
+        "invoiceId": "inv_01M93JJ20M46NG9R7FKHZVH47H"
+      }
+    }
+  ]
+}

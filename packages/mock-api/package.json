@@ -1,0 +1,35 @@
+{
+  "name": "@ubay/mock-api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "In-memory mock of the Ubay API contract (port 8787) so the UIs can be built before services/api exists. Testnet demo only.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "dev:chain": "MOCK_CHAIN=sim tsx watch src/main.ts",
+    "start:chain": "MOCK_CHAIN=sim tsx src/main.ts",
+    "smoke:chain": "tsx scripts/chain-smoke.ts",
+    "check": "pnpm run typecheck && pnpm run test"
+  },
+  "dependencies": {
+    "@fastify/cors": "11.4.3",
+    "@ubay/shared": "workspace:*",
+    "@ubay/sim": "workspace:*",
+    "fastify": "5.12.8",
+    "viem": "2.58.10",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

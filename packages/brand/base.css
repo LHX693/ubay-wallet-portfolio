@@ -1,0 +1,282 @@
+/*
+ * @ubay/brand — minimal reset + component primitives.
+ * Requires tokens.css to be imported first.
+ */
+
+/* ---------- Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--ubay-font-sans);
+  font-size: var(--ubay-font-size-md);
+  line-height: var(--ubay-line-height-normal);
+  color: var(--ubay-color-text);
+  background: var(--ubay-color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
+h1, h2, h3, h4 { line-height: var(--ubay-line-height-tight); font-weight: var(--ubay-font-weight-semibold); }
+h1 { font-size: var(--ubay-font-size-xl); }
+h2 { font-size: var(--ubay-font-size-lg); }
+h3 { font-size: var(--ubay-font-size-md); }
+img, svg, video, canvas { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+a { color: var(--ubay-color-primary); text-underline-offset: 2px; }
+a:hover { color: var(--ubay-color-primary-hover); }
+code, kbd, pre, samp { font-family: var(--ubay-font-mono); font-size: 0.95em; }
+:focus { outline: none; }
+:focus-visible { outline: none; box-shadow: var(--ubay-focus-ring); border-radius: var(--ubay-radius-sm); }
+@media (forced-colors: active) { :focus-visible { outline: 2px solid CanvasText; outline-offset: 2px; } }
+
+.ubay-visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* ---------- Layout helpers ---------- */
+.ubay-container { width: 100%; max-width: var(--ubay-content-max); margin-inline: auto; padding-inline: var(--ubay-space-4); }
+.ubay-container--wide { max-width: var(--ubay-content-max-wide); }
+.ubay-stack { display: flex; flex-direction: column; gap: var(--ubay-space-4); }
+.ubay-row { display: flex; align-items: center; gap: var(--ubay-space-3); flex-wrap: wrap; }
+.ubay-muted { color: var(--ubay-color-text-muted); }
+.ubay-meta { color: var(--ubay-color-text-muted); font-size: var(--ubay-font-size-sm); }
+
+/* ---------- Testnet banner (sticky, never dismissible) ---------- */
+.ubay-banner--testnet {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: center; gap: var(--ubay-space-2);
+  padding: var(--ubay-space-2) var(--ubay-space-4);
+  background: var(--ubay-color-testnet-bg);
+  color: var(--ubay-color-testnet-text);
+  border-bottom: 1px solid var(--ubay-color-testnet-border);
+  font-size: var(--ubay-font-size-sm);
+  font-weight: var(--ubay-font-weight-semibold);
+  text-align: center;
+}
+
+/* Generic inline alert/banner */
+.ubay-alert {
+  display: flex; gap: var(--ubay-space-3); align-items: flex-start;
+  padding: var(--ubay-space-3) var(--ubay-space-4);
+  border: 1px solid var(--ubay-color-info-border);
+  border-radius: var(--ubay-radius-md);
+  background: var(--ubay-color-info-bg);
+  color: var(--ubay-color-text);
+  font-size: var(--ubay-font-size-sm);
+}
+.ubay-alert__title { font-weight: var(--ubay-font-weight-semibold); }
+.ubay-alert--success { background: var(--ubay-color-success-bg); border-color: var(--ubay-color-success-border); }
+.ubay-alert--warning { background: var(--ubay-color-warning-bg); border-color: var(--ubay-color-warning-border); }
+.ubay-alert--danger  { background: var(--ubay-color-danger-bg);  border-color: var(--ubay-color-danger-border); }
+
+/* ---------- Card ---------- */
+.ubay-card {
+  background: var(--ubay-color-surface);
+  border: 1px solid var(--ubay-color-border);
+  border-radius: var(--ubay-radius-lg);
+  box-shadow: var(--ubay-shadow-sm);
+  padding: var(--ubay-space-5);
+}
+.ubay-card--flat { box-shadow: none; }
+.ubay-card__header { display: flex; align-items: center; justify-content: space-between; gap: var(--ubay-space-3); margin-bottom: var(--ubay-space-4); }
+.ubay-card__title { font-size: var(--ubay-font-size-lg); font-weight: var(--ubay-font-weight-semibold); }
+@media (max-width: 400px) { .ubay-card { padding: var(--ubay-space-4); border-radius: var(--ubay-radius-md); } }
+
+/* Key/value rows inside a card (Merchant / Amount / Token / Network ...) */
+.ubay-kv { display: grid; grid-template-columns: minmax(6rem, auto) 1fr; gap: var(--ubay-space-2) var(--ubay-space-4); font-size: var(--ubay-font-size-sm); }
+.ubay-kv dt { color: var(--ubay-color-text-muted); }
+.ubay-kv dd { margin: 0; min-width: 0; text-align: right; }
+
+/* ---------- Button ---------- */
+.ubay-button {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--ubay-space-2);
+  min-height: var(--ubay-control-height);
+  padding: 0 var(--ubay-space-5);
+  border: 1px solid transparent;
+  border-radius: var(--ubay-radius-md);
+  font-size: var(--ubay-font-size-md);
+  font-weight: var(--ubay-font-weight-semibold);
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color var(--ubay-duration-fast) var(--ubay-easing-standard),
+              border-color var(--ubay-duration-fast) var(--ubay-easing-standard),
+              color var(--ubay-duration-fast) var(--ubay-easing-standard);
+  /* default = primary */
+  background: var(--ubay-color-primary);
+  color: var(--ubay-color-on-primary);
+}
+.ubay-button:hover { background: var(--ubay-color-primary-hover); color: var(--ubay-color-on-primary); }
+.ubay-button:active { background: var(--ubay-color-primary-active); }
+.ubay-button--primary { /* explicit alias of default */ }
+.ubay-button--block { display: flex; width: 100%; }
+.ubay-button--sm { min-height: 2rem; padding: 0 var(--ubay-space-3); font-size: var(--ubay-font-size-sm); border-radius: var(--ubay-radius-sm); }
+
+.ubay-button--secondary {
+  background: var(--ubay-color-surface);
+  color: var(--ubay-color-text);
+  border-color: var(--ubay-color-border-strong);
+}
+.ubay-button--secondary:hover { background: var(--ubay-color-surface-sunken); color: var(--ubay-color-text); }
+.ubay-button--secondary:active { background: var(--ubay-color-neutral-bg); }
+
+.ubay-button--ghost { background: transparent; color: var(--ubay-color-primary); }
+.ubay-button--ghost:hover { background: var(--ubay-color-primary-subtle); color: var(--ubay-color-primary); }
+.ubay-button--ghost:active { background: var(--ubay-color-primary-subtle); }
+
+.ubay-button--danger { background: var(--ubay-color-danger); color: #ffffff; }
+.ubay-button--danger:hover, .ubay-button--danger:active { background: var(--ubay-color-danger); color: #ffffff; filter: brightness(0.92); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ubay-button--danger { color: #1a0707; } }
+:root[data-theme="dark"] .ubay-button--danger { color: #1a0707; }
+
+.ubay-button:disabled,
+.ubay-button[aria-disabled="true"] {
+  cursor: not-allowed;
+  background: var(--ubay-color-neutral-bg);
+  color: var(--ubay-color-text-muted);
+  border-color: var(--ubay-color-neutral-border);
+  filter: none;
+}
+/* Loading: set aria-busy="true" (+ disabled) on the button; keep the label, e.g. "Sending…" */
+.ubay-button[aria-busy="true"] { cursor: progress; }
+.ubay-button[aria-busy="true"]::before {
+  content: ""; width: 1em; height: 1em; flex: none;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
+  animation: ubay-spin 0.8s linear infinite;
+}
+.ubay-button--loading { cursor: progress; }
+.ubay-button--loading::before {
+  content: ""; width: 1em; height: 1em; flex: none;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
+  animation: ubay-spin 0.8s linear infinite;
+}
+@keyframes ubay-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .ubay-button[aria-busy="true"]::before, .ubay-button--loading::before, .ubay-spinner { animation-duration: 2.4s; }
+}
+
+.ubay-spinner {
+  display: inline-block; width: 1.25em; height: 1.25em;
+  border: 2px solid var(--ubay-color-border); border-top-color: var(--ubay-color-primary);
+  border-radius: 50%; animation: ubay-spin 0.8s linear infinite; vertical-align: middle;
+}
+
+/* ---------- Badge (status pill) ---------- */
+/* Always text + dot; color is never the only signal. */
+.ubay-badge {
+  display: inline-flex; align-items: center; gap: var(--ubay-space-1);
+  padding: 2px var(--ubay-space-2);
+  border: 1px solid var(--ubay-color-neutral-border);
+  border-radius: var(--ubay-radius-pill);
+  background: var(--ubay-color-neutral-bg);
+  color: var(--ubay-color-neutral);
+  font-size: var(--ubay-font-size-xs);
+  font-weight: var(--ubay-font-weight-semibold);
+  line-height: 1.5;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.ubay-badge::before { content: ""; width: 0.5em; height: 0.5em; border-radius: 50%; background: currentColor; flex: none; }
+.ubay-badge--awaiting   { background: var(--ubay-color-info-bg);    border-color: var(--ubay-color-info-border);    color: var(--ubay-color-info); }
+.ubay-badge--confirming { background: var(--ubay-color-warning-bg); border-color: var(--ubay-color-warning-border); color: var(--ubay-color-warning); }
+.ubay-badge--confirming::before { animation: ubay-pulse 1.4s ease-in-out infinite; }
+.ubay-badge--paid       { background: var(--ubay-color-success-bg); border-color: var(--ubay-color-success-border); color: var(--ubay-color-success); }
+.ubay-badge--review     { background: var(--ubay-color-danger-bg);  border-color: var(--ubay-color-danger-border);  color: var(--ubay-color-danger); }
+.ubay-badge--expired    { background: var(--ubay-color-neutral-bg); border-color: var(--ubay-color-neutral-border); color: var(--ubay-color-neutral); }
+.ubay-badge--failed     { background: var(--ubay-color-danger-bg);  border-color: var(--ubay-color-danger-border);  color: var(--ubay-color-danger); }
+.ubay-badge--neutral    { /* default look */ }
+@keyframes ubay-pulse { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .ubay-badge--confirming::before { animation: none; } }
+
+/* ---------- Form field ---------- */
+.ubay-field { display: flex; flex-direction: column; gap: var(--ubay-space-1); }
+.ubay-field__label { font-size: var(--ubay-font-size-sm); font-weight: var(--ubay-font-weight-medium); color: var(--ubay-color-text); }
+.ubay-field__hint { font-size: var(--ubay-font-size-xs); color: var(--ubay-color-text-muted); }
+.ubay-field__error { font-size: var(--ubay-font-size-xs); color: var(--ubay-color-danger); font-weight: var(--ubay-font-weight-medium); }
+.ubay-field input,
+.ubay-field select,
+.ubay-field textarea,
+.ubay-input {
+  width: 100%;
+  min-height: var(--ubay-control-height);
+  padding: var(--ubay-space-2) var(--ubay-space-3);
+  font-size: var(--ubay-font-size-md);
+  background: var(--ubay-color-surface);
+  color: var(--ubay-color-text);
+  border: 1px solid var(--ubay-color-border-strong);
+  border-radius: var(--ubay-radius-md);
+  transition: border-color var(--ubay-duration-fast) var(--ubay-easing-standard);
+}
+.ubay-field input::placeholder, .ubay-field textarea::placeholder, .ubay-input::placeholder { color: var(--ubay-color-text-subtle); }
+.ubay-field input:focus-visible, .ubay-field select:focus-visible, .ubay-field textarea:focus-visible, .ubay-input:focus-visible {
+  border-color: var(--ubay-color-primary); box-shadow: var(--ubay-focus-ring); border-radius: var(--ubay-radius-md);
+}
+.ubay-field input[aria-invalid="true"], .ubay-field select[aria-invalid="true"], .ubay-field textarea[aria-invalid="true"], .ubay-input[aria-invalid="true"] {
+  border-color: var(--ubay-color-danger);
+}
+.ubay-field input:disabled, .ubay-field input[readonly], .ubay-input:disabled, .ubay-input[readonly] {
+  background: var(--ubay-color-surface-sunken); color: var(--ubay-color-text-muted);
+}
+
+/* ---------- Amount ---------- */
+.ubay-amount {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  font-weight: var(--ubay-font-weight-semibold);
+  white-space: nowrap;
+}
+.ubay-amount__unit { font-weight: var(--ubay-font-weight-medium); color: var(--ubay-color-text-muted); margin-left: 0.25em; font-size: 0.7em; }
+.ubay-amount--hero { font-size: clamp(var(--ubay-font-size-lg), 8.5vw, var(--ubay-font-size-2xl)); line-height: var(--ubay-line-height-tight); letter-spacing: -0.01em; }
+.ubay-amount--lg { font-size: var(--ubay-font-size-lg); }
+@media (max-width: 360px) { .ubay-amount--hero { font-size: var(--ubay-font-size-xl); } }
+
+/* ---------- Address / hash ---------- */
+/* Render the full value in title/aria-label; show truncated "0x51bE…04aA" text. */
+.ubay-address {
+  display: inline-block;
+  max-width: 100%;
+  font-family: var(--ubay-font-mono);
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+.ubay-address--full { white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
+.ubay-address--chip {
+  padding: 1px var(--ubay-space-2);
+  background: var(--ubay-color-surface-sunken);
+  border: 1px solid var(--ubay-color-border);
+  border-radius: var(--ubay-radius-sm);
+}
+
+/* Copy button feedback: toggle data-copied="true" for ~1.5s */
+.ubay-copy { display: inline-flex; align-items: center; gap: var(--ubay-space-1); }
+.ubay-copy[data-copied="true"] { color: var(--ubay-color-success); }
+
+/* ---------- Progress (x/N confirmations) ---------- */
+.ubay-progress {
+  width: 100%; height: 6px; appearance: none; -webkit-appearance: none;
+  border: none; border-radius: var(--ubay-radius-pill);
+  background: var(--ubay-color-neutral-bg); overflow: hidden;
+}
+.ubay-progress::-webkit-progress-bar { background: var(--ubay-color-neutral-bg); border-radius: var(--ubay-radius-pill); }
+.ubay-progress::-webkit-progress-value { background: var(--ubay-color-primary); border-radius: var(--ubay-radius-pill); transition: width var(--ubay-duration-slow) var(--ubay-easing-standard); }
+.ubay-progress::-moz-progress-bar { background: var(--ubay-color-primary); border-radius: var(--ubay-radius-pill); }
+
+/* ---------- Table (merchant dashboard) ---------- */
+.ubay-table { width: 100%; border-collapse: collapse; font-size: var(--ubay-font-size-sm); }
+.ubay-table th { text-align: left; font-weight: var(--ubay-font-weight-semibold); color: var(--ubay-color-text-muted); padding: var(--ubay-space-2) var(--ubay-space-3); border-bottom: 1px solid var(--ubay-color-border); }
+.ubay-table td { padding: var(--ubay-space-3); border-bottom: 1px solid var(--ubay-color-border); vertical-align: middle; }
+.ubay-table td.ubay-num, .ubay-table th.ubay-num { text-align: right; font-variant-numeric: tabular-nums; }
+.ubay-table tbody tr:hover { background: var(--ubay-color-primary-subtle); }
+.ubay-table-wrap { width: 100%; overflow-x: auto; }
+
+/* ---------- Skeleton (loading) ---------- */
+.ubay-skeleton { display: block; height: 1em; border-radius: var(--ubay-radius-sm); background: var(--ubay-color-neutral-bg); animation: ubay-pulse 1.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ubay-skeleton { animation: none; } }

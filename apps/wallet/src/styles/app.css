@@ -1,0 +1,87 @@
+/* Ubay Wallet layout. Colors/spacing come from @ubay/brand tokens only. */
+.wallet-skip {
+  position: absolute; left: -9999px; top: 0;
+}
+.wallet-skip:focus { left: var(--ubay-space-2); top: var(--ubay-space-2); z-index: 200; background: var(--ubay-color-surface); padding: var(--ubay-space-2); }
+
+.wallet-header {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--ubay-space-2); flex-wrap: nowrap;
+  padding-block: var(--ubay-space-4);
+}
+.wallet-brand { display: inline-flex; align-items: center; gap: var(--ubay-space-2); text-decoration: none; color: var(--ubay-color-text); font-weight: var(--ubay-font-weight-semibold); min-height: 44px; }
+.wallet-brand-mark { color: var(--ubay-color-primary); display: inline-flex; }
+.wallet-brand-name { font-size: var(--ubay-font-size-lg); white-space: nowrap; }
+.wallet-brand { flex-shrink: 0; }
+.wallet-header-tools { display: flex; align-items: center; gap: var(--ubay-space-1); flex-wrap: nowrap; min-width: 0; }
+.wallet-header-tools .ubay-badge { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wallet-icon-link { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--ubay-color-text-muted); text-decoration: none; font-size: var(--ubay-font-size-lg); border-radius: var(--ubay-radius-md); }
+.wallet-icon-link:hover { color: var(--ubay-color-text); background: var(--ubay-color-surface-sunken); }
+
+.wallet-main { padding-bottom: var(--ubay-space-8); }
+.wallet-main:focus { box-shadow: none; }
+.wallet-footer { padding-block: var(--ubay-space-6); text-align: center; }
+
+.wallet-network::before { background: var(--ubay-color-success); }
+
+.wallet-between { justify-content: space-between; }
+.wallet-end { justify-content: flex-end; }
+.wallet-balance { margin-top: var(--ubay-space-4); display: grid; gap: var(--ubay-space-1); }
+.wallet-balance > * { min-width: 0; }
+.wallet-break { word-break: break-all; overflow-wrap: anywhere; }
+
+.wallet-mock-tag {
+  display: inline-block; margin-left: var(--ubay-space-2); padding: 0 var(--ubay-space-2);
+  border: 1px dashed var(--ubay-color-warning-border); border-radius: var(--ubay-radius-sm);
+  color: var(--ubay-color-warning); background: var(--ubay-color-warning-bg);
+  font-size: var(--ubay-font-size-xs); font-weight: var(--ubay-font-weight-semibold);
+  text-transform: uppercase; letter-spacing: 0.04em; vertical-align: middle;
+}
+
+.wallet-code {
+  display: block; padding: var(--ubay-space-2) var(--ubay-space-3);
+  background: var(--ubay-color-surface-sunken); border: 1px solid var(--ubay-color-border);
+  border-radius: var(--ubay-radius-sm); font-size: var(--ubay-font-size-xs);
+  word-break: break-all; overflow-wrap: anywhere;
+}
+
+.wallet-intent {
+  padding: var(--ubay-space-3) var(--ubay-space-4);
+  border-left: 3px solid var(--ubay-color-primary);
+  background: var(--ubay-color-primary-subtle);
+  border-radius: var(--ubay-radius-sm);
+  display: grid; gap: var(--ubay-space-1);
+}
+
+.wallet-expand summary, .wallet-tech summary {
+  cursor: pointer; color: var(--ubay-color-primary); font-size: var(--ubay-font-size-sm);
+  min-height: 32px; display: inline-flex; align-items: center;
+}
+.wallet-tech { border-top: 1px solid var(--ubay-color-border); padding-top: var(--ubay-space-3); }
+.wallet-tech .ubay-kv { margin-top: var(--ubay-space-3); }
+
+.wallet-countdown { font-variant-numeric: tabular-nums; }
+.wallet-countdown--low { color: var(--ubay-color-danger); font-weight: var(--ubay-font-weight-semibold); }
+
+.wallet-status-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2rem; height: 2rem; border-radius: 50%; font-weight: var(--ubay-font-weight-bold);
+  background: var(--ubay-color-neutral-bg); color: var(--ubay-color-text);
+}
+.wallet-status--success .wallet-status-icon { background: var(--ubay-color-success-bg); color: var(--ubay-color-success); }
+.wallet-status--warning .wallet-status-icon { background: var(--ubay-color-warning-bg); color: var(--ubay-color-warning); }
+.wallet-status--danger .wallet-status-icon { background: var(--ubay-color-danger-bg); color: var(--ubay-color-danger); }
+.wallet-status--progress .wallet-status-icon { background: var(--ubay-color-info-bg); color: var(--ubay-color-info); }
+.wallet-status-icon--spin { animation: wallet-spin 1.2s linear infinite; }
+@keyframes wallet-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .wallet-status-icon--spin { animation: none; }
+}
+
+.wallet-skel-lg { height: 2.5rem; width: 70%; margin-bottom: var(--ubay-space-2); }
+.wallet-skel-sm { height: 1rem; width: 45%; }
+.wallet-tight { gap: var(--ubay-space-1); }
+
+/* The language selector stays usable without widening narrow screens. */
+.language-switcher { width: auto; min-width: 0; min-height: 40px; font-size: var(--ubay-font-size-sm); padding: 0.4rem 1.6rem 0.4rem 0.6rem; }
+html[lang="zh-TW"] body { font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif; }
+@media (max-width: 480px) { .wallet-header { flex-wrap: wrap; } .wallet-header-tools { margin-left: auto; flex-wrap: wrap; justify-content: flex-end; } }

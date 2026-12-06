@@ -1,0 +1,13 @@
+{
+  "chainId": 31337,
+  "demoUSD": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+  "demoUSDDecimals": 6,
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "entryPoint": "0x4337084D9E255Ff0702461CF8895CE9E3b5Ff108",
+  "entryPointVersion": "0.8",
+  "paymaster": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+  "paymasterDepositWei": 10000000000000000000,
+  "senderCreator": "0x449ED7C3e6Fee6a97311d4b55475DF59C44AdD33",
+  "simpleAccountFactory": "0x13E9ed32155810FDbd067D4522C492D6f68E5944",
+  "sponsorSigner": "0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+}

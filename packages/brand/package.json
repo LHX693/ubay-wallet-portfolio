@@ -1,0 +1,32 @@
+{
+  "name": "@ubay/brand",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ubay design tokens, base CSS primitives and logo. Status/error copy lives in @ubay/shared (ui-status.ts). TESTNET ONLY prototype brand.",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./tokens.css": "./tokens.css",
+    "./base.css": "./base.css",
+    "./logo": "./src/logo.ts",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "tokens.css",
+    "base.css",
+    "src",
+    "assets",
+    "README.md"
+  ],
+  "scripts": {
+    "contrast": "node scripts/contrast.mjs",
+    "check": "pnpm run typecheck && pnpm run contrast",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}

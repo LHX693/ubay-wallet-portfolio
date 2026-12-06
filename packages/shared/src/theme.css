@@ -1,0 +1,24 @@
+/* Ubay design tokens (docs/sections/03-frontend.md §5). */
+:root {
+  --ubay-primary: #2f5bea;
+  --ubay-ink: #14161a;
+  --ubay-surface: #ffffff;
+  --ubay-muted: #6b7280;
+  --ubay-success: #1f9d55;
+  --ubay-warning: #b7791f;
+  --ubay-danger: #c53030;
+  --ubay-testnet: #fde68a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ubay-primary: #7c9bff;
+    --ubay-ink: #f3f4f6;
+    --ubay-surface: #14161a;
+    --ubay-muted: #9ca3af;
+    --ubay-success: #48bb78;
+    --ubay-warning: #ecc94b;
+    --ubay-danger: #fc8181;
+    --ubay-testnet: #78590f;
+  }
+}

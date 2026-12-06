@@ -1,0 +1,24 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc_version = "0.8.28"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 1000000
+via_ir = false
+# Deploy.s.sol reads the canonical (CREATE2) EntryPoint v0.8 / SimpleAccountFactory
+# creation bytecode shipped with eth-infinitism v0.8.0 and writes deployments/<chainId>.json.
+fs_permissions = [
+  { access = "read", path = "./lib/account-abstraction/deployments" },
+  { access = "read-write", path = "./deployments" },
+]
+
+[rpc_endpoints]
+local = "http://127.0.0.1:8545"
+base_sepolia = "${BASE_SEPOLIA_RPC_URL}"
+
+[etherscan]
+base_sepolia = { key = "${BASESCAN_API_KEY}", chain = 84532 }

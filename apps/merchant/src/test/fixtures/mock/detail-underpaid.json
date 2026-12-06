@@ -1,0 +1,313 @@
+{
+  "invoice": {
+    "id": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+    "externalRef": "dt-lantern-underpaid-mxanvqsg",
+    "description": "Dream Town Lantern",
+    "merchant": {
+      "id": "mer_demo",
+      "name": "Demo Shop"
+    },
+    "state": "NEEDS_REVIEW",
+    "stateVersion": 2,
+    "reviewReason": "UNDERPAID",
+    "chainId": 31337,
+    "token": {
+      "address": "0x407e47b20c010e756d363f92db6498341a03c67f",
+      "symbol": "DEMOUSD",
+      "decimals": 6
+    },
+    "amount": "10000000",
+    "buyerAddress": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+    "receivingAddress": "0xef584eb4d7fdf02cf7c8357c11d7b86978701ca7",
+    "createdAt": 1796490201,
+    "expiresAt": 1796491101,
+    "graceSeconds": 120,
+    "serverNow": 1796490201,
+    "attempt": {
+      "id": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "invoiceId": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+      "seq": 1,
+      "state": "INCLUDED_SUCCESS",
+      "stateVersion": 5,
+      "sender": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+      "chainId": 31337,
+      "entryPoint": "0x4337084D9E255Ff0702461CF8895CE9E3b5Ff108",
+      "call": {
+        "to": "0x407e47b20c010e756d363f92db6498341a03c67f",
+        "data": "0xa9059cbb000000000000000000000000ef584eb4d7fdf02cf7c8357c11d7b86978701ca70000000000000000000000000000000000000000000000000000000000989680",
+        "value": "0"
+      },
+      "userOpHash": "0xb50cc22072f88aaa8f7988e7e1f4d1700341fb5cd6d27a5981d9105cecdf6104",
+      "userOp": {
+        "sender": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+        "nonce": "0x0",
+        "callData": "0xb61d27f6000000000000000000000000407e47b20c010e756d363f92db6498341a03c67f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000044a9059cbb000000000000000000000000ef584eb4d7fdf02cf7c8357c11d7b86978701ca7000000000000000000000000000000000000000000000000000000000098968000000000000000000000000000000000000000000000000000000000",
+        "callGasLimit": "0x186a0",
+        "verificationGasLimit": "0x186a0",
+        "preVerificationGas": "0xc350",
+        "maxFeePerGas": "0x3b9aca00",
+        "maxPriorityFeePerGas": "0x3b9aca00",
+        "paymaster": "0xef90cc1459bb2e1ef5a4d97e40d01091cbb73c71",
+        "paymasterVerificationGasLimit": "0x186a0",
+        "paymasterPostOpGasLimit": "0x0",
+        "paymasterData": "0x00006b14463100006b1443bb70622894f44c7fc2f6fbb084bd80f86461f8dc5e5cd7c02b9cf26675eb5bf68cb4b2645be4b35e49b75a09828fb2db0b9f4cf342fb8afdda012d66157656d39f1b",
+        "signature": "0x1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+      },
+      "opNonce": "0",
+      "validUntil": 1796490801,
+      "sponsorDenyCode": null,
+      "bundleTxHash": "0x99df6b1a451d6918a3e10ede16bfd85de98d7142af1cdbc775b5451dd77d7b1e",
+      "includedBlockNumber": 4,
+      "confirmations": {
+        "current": 2,
+        "required": 2
+      },
+      "submitError": null,
+      "resolvedAt": 1796490201,
+      "resolutionReason": "CONFIRMED",
+      "createdAt": 1796490201,
+      "updatedAt": 1796490201
+    },
+    "confirmations": {
+      "current": 2,
+      "required": 2
+    },
+    "paidTxHash": null,
+    "fulfillment": null
+  },
+  "summary": {
+    "id": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+    "externalRef": "dt-lantern-underpaid-mxanvqsg",
+    "description": "Dream Town Lantern",
+    "state": "NEEDS_REVIEW",
+    "chainId": 31337,
+    "expectedAmount": "10000000",
+    "verifiedAmount": "9900000",
+    "difference": "-100000",
+    "reviewReason": "UNDERPAID",
+    "attempts": 1,
+    "exceptions": [
+      "UNDERPAID"
+    ],
+    "explorerUrl": null,
+    "fulfilled": false,
+    "createdAt": 1796490201,
+    "expiresAt": 1796491101
+  },
+  "attempts": [
+    {
+      "id": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "invoiceId": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+      "seq": 1,
+      "state": "INCLUDED_SUCCESS",
+      "stateVersion": 5,
+      "sender": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+      "chainId": 31337,
+      "entryPoint": "0x4337084D9E255Ff0702461CF8895CE9E3b5Ff108",
+      "call": {
+        "to": "0x407e47b20c010e756d363f92db6498341a03c67f",
+        "data": "0xa9059cbb000000000000000000000000ef584eb4d7fdf02cf7c8357c11d7b86978701ca70000000000000000000000000000000000000000000000000000000000989680",
+        "value": "0"
+      },
+      "userOpHash": "0xb50cc22072f88aaa8f7988e7e1f4d1700341fb5cd6d27a5981d9105cecdf6104",
+      "userOp": {
+        "sender": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+        "nonce": "0x0",
+        "callData": "0xb61d27f6000000000000000000000000407e47b20c010e756d363f92db6498341a03c67f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000044a9059cbb000000000000000000000000ef584eb4d7fdf02cf7c8357c11d7b86978701ca7000000000000000000000000000000000000000000000000000000000098968000000000000000000000000000000000000000000000000000000000",
+        "callGasLimit": "0x186a0",
+        "verificationGasLimit": "0x186a0",
+        "preVerificationGas": "0xc350",
+        "maxFeePerGas": "0x3b9aca00",
+        "maxPriorityFeePerGas": "0x3b9aca00",
+        "paymaster": "0xef90cc1459bb2e1ef5a4d97e40d01091cbb73c71",
+        "paymasterVerificationGasLimit": "0x186a0",
+        "paymasterPostOpGasLimit": "0x0",
+        "paymasterData": "0x00006b14463100006b1443bb70622894f44c7fc2f6fbb084bd80f86461f8dc5e5cd7c02b9cf26675eb5bf68cb4b2645be4b35e49b75a09828fb2db0b9f4cf342fb8afdda012d66157656d39f1b",
+        "signature": "0x1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+      },
+      "opNonce": "0",
+      "validUntil": 1796490801,
+      "sponsorDenyCode": null,
+      "bundleTxHash": "0x99df6b1a451d6918a3e10ede16bfd85de98d7142af1cdbc775b5451dd77d7b1e",
+      "includedBlockNumber": 4,
+      "confirmations": {
+        "current": 2,
+        "required": 2
+      },
+      "submitError": null,
+      "resolvedAt": 1796490201,
+      "resolutionReason": "CONFIRMED",
+      "createdAt": 1796490201,
+      "updatedAt": 1796490201
+    }
+  ],
+  "transfers": [
+    {
+      "id": 2,
+      "chainId": 31337,
+      "txHash": "0x99df6b1a451d6918a3e10ede16bfd85de98d7142af1cdbc775b5451dd77d7b1e",
+      "logIndex": 0,
+      "blockNumber": 4,
+      "blockHash": "0x4409ef01d424251f9966f9e537da5cc6e9606d4f8d47ada114c89a0ff13c34cb",
+      "blockTimestamp": 1796490201,
+      "tokenAddress": "0x407e47b20c010e756d363f92db6498341a03c67f",
+      "from": "0xb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+      "to": "0xef584eb4d7fdf02cf7c8357c11d7b86978701ca7",
+      "amount": "9900000",
+      "userOpHash": "0xb50cc22072f88aaa8f7988e7e1f4d1700341fb5cd6d27a5981d9105cecdf6104",
+      "attemptId": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "invoiceId": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+      "candidateInvoiceId": null,
+      "classification": "UNDERPAID",
+      "source": "ATTEMPT_RECEIPT",
+      "confirmations": 2,
+      "recordedAt": 1796490201,
+      "explorerUrl": null
+    }
+  ],
+  "fulfillment": null,
+  "audit": [
+    {
+      "id": 12,
+      "at": 1796490201,
+      "actor": "merchant:mer_demo",
+      "entityType": "invoice",
+      "entityId": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+      "event": "invoice.created",
+      "fromState": null,
+      "toState": "AWAITING_PAYMENT",
+      "correlationId": null,
+      "data": {
+        "amount": "10000000",
+        "scenario": "underpaid"
+      }
+    },
+    {
+      "id": 13,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "event": "attempt.created",
+      "fromState": null,
+      "toState": "CREATED",
+      "correlationId": null,
+      "data": {
+        "invoiceId": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+        "seq": 1
+      }
+    },
+    {
+      "id": 14,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "sponsorship",
+      "entityId": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "event": "sponsorship.approved",
+      "fromState": null,
+      "toState": null,
+      "correlationId": null,
+      "data": {
+        "sponsorshipId": 2,
+        "validUntil": 1796490801
+      }
+    },
+    {
+      "id": 15,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "event": "attempt.transition",
+      "fromState": "CREATED",
+      "toState": "SIGNED",
+      "correlationId": null,
+      "data": {
+        "userOpHash": "0xb50cc22072f88aaa8f7988e7e1f4d1700341fb5cd6d27a5981d9105cecdf6104"
+      }
+    },
+    {
+      "id": 16,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "event": "attempt.transition",
+      "fromState": "SIGNED",
+      "toState": "SUBMITTED",
+      "correlationId": null,
+      "data": {}
+    },
+    {
+      "id": 17,
+      "at": 1796490201,
+      "actor": "api",
+      "entityType": "invoice",
+      "entityId": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+      "event": "invoice.transition",
+      "fromState": "AWAITING_PAYMENT",
+      "toState": "CONFIRMING",
+      "correlationId": null,
+      "data": {}
+    },
+    {
+      "id": 18,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "event": "attempt.transition",
+      "fromState": "SUBMITTED",
+      "toState": "INCLUDED_SUCCESS",
+      "correlationId": null,
+      "data": {
+        "txHash": "0x99df6b1a451d6918a3e10ede16bfd85de98d7142af1cdbc775b5451dd77d7b1e",
+        "blockNumber": 4
+      }
+    },
+    {
+      "id": 19,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "attempt",
+      "entityId": "att_01M93JJ2330BKKRR9R4G158ESJ",
+      "event": "attempt.resolved",
+      "fromState": "INCLUDED_SUCCESS",
+      "toState": "INCLUDED_SUCCESS",
+      "correlationId": null,
+      "data": {
+        "reason": "CONFIRMED"
+      }
+    },
+    {
+      "id": 20,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "transfer",
+      "entityId": "2",
+      "event": "transfer.recorded",
+      "fromState": null,
+      "toState": null,
+      "correlationId": null,
+      "data": {
+        "classification": "UNDERPAID",
+        "amount": "9900000",
+        "invoiceId": "inv_01M93JJ232BDA1WKGFMJSG1C7H"
+      }
+    },
+    {
+      "id": 21,
+      "at": 1796490201,
+      "actor": "worker:mock#1",
+      "entityType": "invoice",
+      "entityId": "inv_01M93JJ232BDA1WKGFMJSG1C7H",
+      "event": "invoice.transition",
+      "fromState": "CONFIRMING",
+      "toState": "NEEDS_REVIEW",
+      "correlationId": null,
+      "data": {
+        "reviewReason": "UNDERPAID"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@ubay/e2e",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright end-to-end tests for the Ubay Wallet demo (local chain + mock). TESTNET/LOCAL ONLY.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check": "pnpm run typecheck",
+    "e2e": "node run.mjs",
+    "e2e:chain": "node run.mjs --project chain",
+    "e2e:mock": "node run.mjs --project mock",
+    "install-browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2",
+    "viem": "2.58.10"
+  }
+}
