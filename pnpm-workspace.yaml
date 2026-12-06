@@ -1,0 +1,14 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "services/*"
+  - "sim"
+  - "e2e"
+
+# Dependencies allowed to run install scripts.
+allowBuilds:
+  esbuild: true
+  # Pulled in by @pimlico/alto (sim). Both work without their install scripts
+  # (msgpackr falls back to pure JS; protobufjs' postinstall is only a version check).
+  msgpackr-extract: false
+  protobufjs: false
